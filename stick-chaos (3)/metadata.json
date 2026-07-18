@@ -1,0 +1,8 @@
+{
+  "name": "Stick Chaos",
+  "description": "Native Android port of Stick Chaos runner. Single View + Canvas doodle physics game featuring Mongol saber auto-slicing and screen-shaking slow-mo action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

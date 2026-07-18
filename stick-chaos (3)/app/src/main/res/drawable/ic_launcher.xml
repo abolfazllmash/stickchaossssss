@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background cream color -->
+    <path
+        android:fillColor="#F4EFE1"
+        android:pathData="M0,0 h108 v108 h-108 z" />
+        
+    <!-- Notebook lines -->
+    <path
+        android:strokeColor="#A9C3DC"
+        android:strokeWidth="1"
+        android:pathData="M0,18 L108,18 M0,36 L108,36 M0,54 L108,54 M0,72 L108,72 M0,90 L108,90" />
+    <path
+        android:strokeColor="#D8584C"
+        android:strokeWidth="1.2"
+        android:pathData="M24,0 L24,108" />
+
+    <!-- Red Ink Slash Trail -->
+    <path
+        android:strokeColor="#D8584C"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 64,42 C 72,42 82,48 86,58" />
+    <path
+        android:strokeColor="#D8584C"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 68,38 C 78,38 88,46 92,58" />
+
+    <!-- Stickman Head -->
+    <path
+        android:fillColor="#1C1A14"
+        android:pathData="M 45,40 A 6,6 0 1,1 44.99,40 Z" />
+        
+    <!-- Torso and Legs -->
+    <path
+        android:strokeColor="#1C1A14"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 45,46 L 45,64" />
+        
+    <!-- Front Leg -->
+    <path
+        android:strokeColor="#1C1A14"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 45,64 L 56,76 L 68,76" />
+        
+    <!-- Back Leg -->
+    <path
+        android:strokeColor="#1C1A14"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 45,64 L 32,74 L 20,68" />
+        
+    <!-- Back Arm -->
+    <path
+        android:strokeColor="#1C1A14"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 45,50 L 32,54 L 24,46" />
+
+    <!-- Front Arm holding the saber -->
+    <path
+        android:strokeColor="#1C1A14"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 45,50 L 60,50" />
+
+    <!-- Saber / Sword (curves up elegantly) -->
+    <path
+        android:strokeColor="#1C1A14"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 60,50 Q 72,42 78,28" />
+    <path
+        android:strokeColor="#D8584C"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 61,52 Q 73,44 79,30" />
+        
+    <!-- Crossguard -->
+    <path
+        android:strokeColor="#1C1A14"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M 58,45 L 62,55" />
+</vector>
